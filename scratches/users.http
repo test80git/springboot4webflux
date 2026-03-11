@@ -1,0 +1,18 @@
+###
+POST http://localhost:8080/users
+Content-Type: application/json
+
+{
+  "firstName": "Misha",
+  "lastName": "Kuznetcov",
+  "email": "kuz@mail.ru",
+  "password": "12345678"
+}
+
+###
+GET http://localhost:8080/users/2d37d446-3a07-47a4-96d7-f99343efa1f5
+Content-Type: application/json
+
+###
+GET http://localhost:8080/users
+Content-Type: application/json
